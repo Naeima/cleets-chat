@@ -118,7 +118,7 @@ act, src = activity(
     "fitted midpoint and rate are meta-regressed on standardised population density and population with a DerSimonian-Laird between-district variance, and each "
     "district is shrunk towards the value its covariates predict in proportion to its sampling variance. Intervals come from a parametric bootstrap of 300 "
     "replicates. The estimates describe the fitted curves before the turnover path is applied.",
-    ("VEH0105", "VEH0142", "ONSDensity", "StatsWalesPopulation"), "Sections 4.3 and 5.4", "Section 8 of the companion notebook",
+    ("VEH0105", "VEH0142", "ONSDensity", "StatsWalesPopulation"), "Sections 4.3 and 5.3", "Section 8 of the companion notebook",
     ("hierarchical_midpoints.csv", "hierarchical_covariate_effects.csv"))
 h = pd.read_csv(EXPORTS / "hierarchical_midpoints.csv").sort_values("midpoint_quarters", ascending=False).reset_index(drop=True)
 median = h.midpoint_quarters.median()
@@ -143,7 +143,7 @@ act, src = activity(
     "their battery-electric share follows the sales rule for new cars (24.7% in 2026 rising to 80% in 2030 and 100% in 2035), adjusted for the lower uptake of "
     "Welsh private keepers, which converges on the national mix by 2030. The result is a path, an estimate of what the sales rule delivers to the private car "
     "stock, and not an upper bound. The Weibull ceiling (14-year median life, every scrapped car replaced by a new one) is kept as a benchmark.",
-    ("VEH9901", "VEH1111", "VEH0142", "VEH0105"), "Sections 4.6 and 5.6 to 5.8; Supplementary Tables S15 to S18", "Sections 6 and 11 of the companion notebook",
+    ("VEH9901", "VEH1111", "VEH0142", "VEH0105"), "Sections 4.5 and 5.5 to 5.7; Supplementary Tables S15 to S19", "Sections 6 and 11 of the companion notebook",
     ("turnover_district_inputs_and_results.csv", "turnover_path_central_district_quarter.csv", "turnover_path_2045_by_scrappage_period.csv", "weibull_ceiling_on_cars.csv"))
 t = pd.read_csv(EXPORTS / "turnover_district_inputs_and_results.csv")
 t["code"] = t.district.map(names)
@@ -195,7 +195,7 @@ act, src = activity(
     "and an unconstrained perceptron under one rolling-origin protocol: one quarter ahead for every test quarter from 2022 Q1 to 2025 Q4 (352 district-quarters "
     "per model), and rolled forward 1 to 16 quarters from the same origins. The networks are evaluated only; the predictions to 2045 come from the bounded "
     "logistic capped by the turnover path.",
-    ("VEH0105", "VEH0142", "VEH9901", "VEH1111"), "Sections 4.4, 4.5 and 5.5; Supplementary Table S8", "Sections 9 and 10 of the companion notebook",
+    ("VEH0105", "VEH0142", "VEH9901", "VEH1111"), "Sections 4.4 and 5.4; Supplementary Table S8 (bounded logistic and drift; the network predictions are not in the paper)", "Sections 9 and 10 of the companion notebook",
     ("walk_forward_backtests.csv", "multi_horizon_backtest.csv"))
 wf = pd.read_csv(EXPORTS / "walk_forward_backtests.csv")
 for i, r in wf.iterrows():

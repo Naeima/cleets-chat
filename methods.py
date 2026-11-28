@@ -18,7 +18,7 @@ Edit freely: this file is plain text and the app reloads it on restart.
 # Map from family key (prov:Activity local-name prefix) to explanation.
 METHODS = {
     "diffusion": {
-        "title": "Quarterly predictions to 2045: logistic diffusion capped by the fleet turnover path (paper Sections 4.2, 4.6 and 5.4 to 5.8; Supplementary Tables S9 to S14)",
+        "title": "Quarterly predictions to 2045: logistic diffusion capped by the fleet turnover path (paper Sections 4.2, 4.5 and 5.3 to 5.7; Supplementary Tables S9 to S14)",
         "body": """
 **What is predicted.** For each of the 22 Welsh districts and every quarter from
 2026 Q1 to 2045 Q4: the share of private cars that are battery electric, that is
@@ -57,7 +57,7 @@ scenario, where that falls before 2045 Q4.
 """,
     },
     "hierarchical": {
-        "title": "Hierarchical diffusion by two-stage empirical Bayes (paper Sections 4.3 and 5.4; notebook Section 8)",
+        "title": "Hierarchical diffusion by two-stage empirical Bayes (paper Sections 4.3 and 5.3; notebook Section 8)",
         "body": """
 **Why a second diffusion model.** The independent fits above let covariates enter
 nowhere, and because adoption shares are still a few per cent, rate and midpoint
@@ -94,7 +94,7 @@ later, and the order follows the age of its cars (see the turnover path).
 """,
     },
     "turnover": {
-        "title": "Fleet turnover path from observed scrappage and second-hand entry (paper Sections 4.6 and 5.6 to 5.8; Supplementary Tables S15 to S18; notebook Sections 6 and 11)",
+        "title": "Fleet turnover path from observed scrappage and second-hand entry (paper Sections 4.5 and 5.5 to 5.7; Supplementary Tables S15 to S19; notebook Sections 6 and 11)",
         "body": """
 **What is predicted.** The share of each district's private cars that is battery
 electric if new cars follow the sales rule and cars keep leaving and entering
@@ -165,7 +165,7 @@ out of the adoption models themselves because installation follows uptake.
 """,
     },
     "neural": {
-        "title": "Model comparison: turnover-constrained neural and graph neural predictions (paper Sections 4.4, 4.5 and 5.5; Supplementary Table S8; notebook Sections 9 and 10)",
+        "title": "Model comparison: turnover-constrained neural and graph neural predictions (paper Sections 4.4 and 5.4 and Supplementary Table S8 for the bounded logistic and drift; the network predictions are not in the paper; notebook Sections 9 and 10)",
         "body": """
 **What is compared.** Five models predict private battery-electric cars in each
 district under one protocol: a persistence-with-drift baseline (last value plus the

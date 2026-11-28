@@ -161,20 +161,20 @@ QUESTION_GROUPS = {
             "When does Cardiff reach a 50% BEV share under the central scenario?",
             "How sensitive is Cardiff to the scenario assumption?",
         ],
-        "Hierarchical diffusion (paper Section 5.4)": [
+        "Hierarchical diffusion (paper Section 5.3)": [
             "Which LADs diffuse most slowly?",
             "Which LADs diffuse fastest?",
             "What are Gwynedd's hierarchical diffusion midpoint and rate?",
             "What makes an LAD diffuse late?",
         ],
-        "Fleet turnover path: scrappage and second-hand entry (paper Sections 4.6 and 5.6)": [
+        "Fleet turnover path: scrappage and second-hand entry (paper Sections 4.5 and 5.5)": [
             "What is the turnover path for Ceredigion?",
             "How old are the private cars in Blaenau Gwent?",
             "What is the Wales turnover path at 2045 under different scrappage rates?",
             "Which districts have the oldest cars?",
             "Which LADs have the largest residual of petrol and diesel cars?",
         ],
-        "Model accuracy: neural, graph neural, drift and logistic backtests (paper Section 5.5)": [
+        "Model accuracy: neural, graph neural, drift and logistic backtests (paper Section 5.4 for the logistic and drift)": [
             "Which model is most accurate?",
             "How well does the turnover-constrained neural network perform?",
             "Does the graph neural network beat the bounded logistic?",

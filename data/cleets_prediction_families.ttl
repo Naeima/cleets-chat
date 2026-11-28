@@ -2997,7 +2997,7 @@ data:Period2045Q4 a cleets:Quarter,
         <https://w3id.org/def/cleets/data#dataset/VEH0105>,
         <https://w3id.org/def/cleets/data#dataset/VEH0142> ;
     cleets:notebookStage "Section 8 of the companion notebook" ;
-    cleets:paperSection "Sections 4.3 and 5.4" .
+    cleets:paperSection "Sections 4.3 and 5.3" .
 
 <https://w3id.org/def/cleets/data#activity/covariates-2026-09-16> a prov:Activity ;
     rdfs:label "Cross-sectional covariate comparison (leave-one-out)"@en ;
@@ -3014,7 +3014,7 @@ data:Period2045Q4 a cleets:Quarter,
 
 <https://w3id.org/def/cleets/data#activity/neural-2026-11-24> a prov:Activity ;
     rdfs:label "Turnover-constrained neural and graph neural predictions (model comparison)"@en ;
-    dcterms:bibliographicCitation "Companion notebook to \"Predicting electric vehicle adoption in Wales from open data integrated in semantic knowledge graphs\" (manuscript, 2026): EVAdoptionWalesPredictionsModels24Nov.ipynb, Sections 9 and 10 of the companion notebook; paper Sections 4.4, 4.5 and 5.5; Supplementary Table S8. Values taken from: walk_forward_backtests.csv, multi_horizon_backtest.csv."@en ;
+    dcterms:bibliographicCitation "Companion notebook to \"Predicting electric vehicle adoption in Wales from open data integrated in semantic knowledge graphs\" (manuscript, 2026): EVAdoptionWalesPredictionsModels24Nov.ipynb, Sections 9 and 10 of the companion notebook; paper Sections 4.4 and 5.4 and Supplementary Table S8 for the bounded logistic and drift; the network predictions are not in the paper. Values taken from: walk_forward_backtests.csv, multi_horizon_backtest.csv."@en ;
     dcterms:source "notebook exports: walk_forward_backtests.csv, multi_horizon_backtest.csv" ;
     rdfs:comment "A multilayer perceptron and a two-layer graph convolutional network over a 22-district similarity graph predict the battery-electric share of the cars that enter private keepership in a district and quarter; the stock follows from the turnover identity, so a prediction cannot grow faster than the entering cars permit (1.48% of the private car stock each quarter, from the turnover model). They are compared with a bounded logistic, a persistence-with-drift baseline and an unconstrained perceptron under one rolling-origin protocol: one quarter ahead for every test quarter from 2022 Q1 to 2025 Q4 (352 district-quarters per model), and rolled forward 1 to 16 quarters from the same origins. The networks are evaluated only; the predictions to 2045 come from the bounded logistic capped by the turnover path."@en ;
     prov:endedAtTime "2026-11-24"^^xsd:date ;
@@ -3023,7 +3023,7 @@ data:Period2045Q4 a cleets:Quarter,
         <https://w3id.org/def/cleets/data#dataset/VEH1111>,
         <https://w3id.org/def/cleets/data#dataset/VEH9901> ;
     cleets:notebookStage "Sections 9 and 10 of the companion notebook" ;
-    cleets:paperSection "Sections 4.4, 4.5 and 5.5; Supplementary Table S8" .
+    cleets:paperSection "Sections 4.4 and 5.4; Supplementary Table S8 (bounded logistic and drift; the network predictions are not in the paper)" .
 
 cleets:ModelMetric a owl:Class ;
     rdfs:label "Model evaluation metric"@en ;
@@ -3061,7 +3061,7 @@ cleets:ModelMetric a owl:Class ;
 
 <https://w3id.org/def/cleets/data#activity/turnover-2026-11-24> a prov:Activity ;
     rdfs:label "Fleet turnover path from observed scrappage and second-hand entry"@en ;
-    dcterms:bibliographicCitation "Companion notebook to \"Predicting electric vehicle adoption in Wales from open data integrated in semantic knowledge graphs\" (manuscript, 2026): EVAdoptionWalesPredictionsModels24Nov.ipynb, Sections 6 and 11 of the companion notebook; paper Sections 4.6 and 5.6 to 5.8; Supplementary Tables S15 to S18. Values taken from: turnover_district_inputs_and_results.csv, turnover_path_central_district_quarter.csv, turnover_path_2045_by_scrappage_period.csv, weibull_ceiling_on_cars.csv."@en ;
+    dcterms:bibliographicCitation "Companion notebook to \"Predicting electric vehicle adoption in Wales from open data integrated in semantic knowledge graphs\" (manuscript, 2026): EVAdoptionWalesPredictionsModels24Nov.ipynb, Sections 6 and 11 of the companion notebook; paper Sections 4.5 and 5.5 to 5.7; Supplementary Tables S15 to S19. Values taken from: turnover_district_inputs_and_results.csv, turnover_path_central_district_quarter.csv, turnover_path_2045_by_scrappage_period.csv, weibull_ceiling_on_cars.csv."@en ;
     dcterms:source "notebook exports: turnover_district_inputs_and_results.csv, turnover_path_central_district_quarter.csv, turnover_path_2045_by_scrappage_period.csv, weibull_ceiling_on_cars.csv" ;
     rdfs:comment "A stock-flow model of private cars by district, fuel and year of first registration, started from the cars licensed at 2026 Q2 (VEH9901). Cars leave at the retention rates observed for British cohorts between year ends (VEH1111; 2021 to 2025 in the central scenario) and are replaced one for one, so each district's private car stock is held at its 2026 Q2 level. Cars enter private keepership at the ages at which they do so in each district, new and second hand, and their battery-electric share follows the sales rule for new cars (24.7% in 2026 rising to 80% in 2030 and 100% in 2035), adjusted for the lower uptake of Welsh private keepers, which converges on the national mix by 2030. The result is a path, an estimate of what the sales rule delivers to the private car stock, and not an upper bound. The Weibull ceiling (14-year median life, every scrapped car replaced by a new one) is kept as a benchmark."@en ;
     prov:endedAtTime "2026-11-24"^^xsd:date ;
@@ -3070,7 +3070,7 @@ cleets:ModelMetric a owl:Class ;
         <https://w3id.org/def/cleets/data#dataset/VEH1111>,
         <https://w3id.org/def/cleets/data#dataset/VEH9901> ;
     cleets:notebookStage "Sections 6 and 11 of the companion notebook" ;
-    cleets:paperSection "Sections 4.6 and 5.6 to 5.8; Supplementary Tables S15 to S18" .
+    cleets:paperSection "Sections 4.5 and 5.5 to 5.7; Supplementary Tables S15 to S19" .
 
 <https://w3id.org/def/cleets/data#dataset/VEH0105> dcterms:identifier "VEH0105" ;
     dcterms:license <https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/> .

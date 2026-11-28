@@ -366,7 +366,7 @@ class CLEETSKG:
                 fam["used"].append(str(d))
         if "diffusion" in self._families:
             f = self._families["diffusion"]
-            f.setdefault("paper", ""); f["paper"] = f["paper"] or "Sections 4.2 and 4.6 (methods); 5.4 to 5.8 (results)"
+            f.setdefault("paper", ""); f["paper"] = f["paper"] or "Sections 4.2 and 4.5 (methods); 5.3 to 5.7 (results)"
             f["stage"] = f["stage"] or "Sections 6 and 13 of the companion notebook"
 
     def _family_of(self, s) -> str:
