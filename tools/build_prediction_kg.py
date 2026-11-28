@@ -110,7 +110,7 @@ g.set((act, RDFS.comment, Literal(
     "to 50%. High: the scrappage rates of 2014 to 2019. Counts are the share multiplied by the district's private cars at "
     "2026 Q2; the petrol and diesel cars remaining, hybrids included, are those cars less the predicted battery-electric cars.")))
 g.set((act, PROV.endedAtTime, Literal(datetime.now(timezone.utc).isoformat(timespec="seconds"), datatype=XSD.dateTime)))
-g.set((act, C.paperSection, Literal("Sections 4.2 and 4.6 (methods); 5.4, 5.6, 5.7 and 5.8 (results)")))
+g.set((act, C.paperSection, Literal("Sections 4.2 and 4.5 (methods); 5.3, 5.5, 5.6 and 5.7 (results)")))
 g.set((act, C.notebookStage, Literal("Sections 6 and 7 of the companion notebook (export in Section 13)")))
 g.set((act, DCTERMS.bibliographicCitation, Literal(
     f'Companion notebook to "{PAPER_TITLE}" (manuscript, 2026): {NOTEBOOK}, export diffusion_scenarios_to_2045.csv.', lang="en")))
